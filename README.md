@@ -29,6 +29,7 @@ Creators, filmmakers, editors and motion designers who want a real, repeatable w
 - [`templates/post-checklist.md`](templates/post-checklist.md): check before you hit publish
 - [`prompts/claude-prompts.md`](prompts/claude-prompts.md): ready-to-paste prompts for every step
 - [`ideas/`](ideas/): an idea backlog
+- [`case-studies/`](case-studies/): real projects, step by step ([01: two VSLs with code-made motion graphics](case-studies/01-vsl-motion-graphics.md))
 
 ## How to use it
 1. Copy `CLAUDE.md` into your project folder (or your global Claude settings).
@@ -36,7 +37,8 @@ Creators, filmmakers, editors and motion designers who want a real, repeatable w
 3. Paste the prompts from `prompts/claude-prompts.md` as you go.
 
 ## Roadmap
-- [ ] Case studies: real shoots from idea to posted Reel, with before/after
+- [x] First case study: [two VSLs with code-made motion graphics](case-studies/01-vsl-motion-graphics.md)
+- [ ] More case studies: real shoots from idea to posted Reel, with before/after
 - [ ] Remotion / HyperFrames animation templates (captions, titles, lower thirds)
 - [ ] Arabic versions of every guide
 - [ ] Sound design kit guide
